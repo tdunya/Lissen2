@@ -1,0 +1,16 @@
+# ASP.NET Core-un yaratdığı müvəqqəti qovluqlar
+bin/
+obj/
+
+# SQLite bazası (Məlumatların gite düşməməsi üçün)
+*.db
+*.sqlite
+*.sqlite-journal
+
+# Visual Studio və VS Code tənzimləmələri
+.vscode/
+.vs/
+*.user
+
+# MacOS-un yaratdığı sistem faylları
+.DS_Store
